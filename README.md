@@ -10,4 +10,4 @@ I'm focused on self-supervised learning and world models.
 
 ## Links
 
-[Website](https://tariolle.github.io/) · [CV](https://tariolle.github.io/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/florent-tariolle/) · [Google Scholar](https://scholar.google.com/citations?user=z5QWV8kAAAAJ)
+[Website](https://tariolle.com/) · [CV](https://tariolle.com/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/florent-tariolle/) · [Google Scholar](https://scholar.google.com/citations?user=z5QWV8kAAAAJ)
