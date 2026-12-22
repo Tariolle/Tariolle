@@ -16,4 +16,4 @@ I work on self-supervised learning and world models. Sometimes I get sidetracked
 ## Sidetracked
 
 - [**Brocard–Ramanujan (Erdős #398)**](https://arxiv.org/abs/2612.26449) — Lean proof that n! + 1 is a square only for n = 4, 5, 7, a problem posed in 1876.
-- [**Rose**](https://github.com/Alban1911/Rose) — League of Legends skin changer. Co-founder and lead developer; 100K+ monthly active users.
+- [**Rose**](https://github.com/Alban1911/Rose) — League of Legends skin changer. Co-founder and former lead developer; 100K+ monthly active users.
